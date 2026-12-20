@@ -1,11 +1,111 @@
+
 ---
-title: "CREZSPO Portfolio"
+title: "Home"
 ---
 
-## Infrastructure test
+<div class="hero">
 
-My portfolio is successfully deployed using Quarto and GitHub Pages.
+<div class="hero-label">
+ACTUARIAL SCIENCE · DATA SCIENCE · QUANTITATIVE ANALYTICS
+</div>
 
-This is a Quarto website.
+# Turning complex data into meaningful insights.
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+<div class="hero-description">
+
+I'm interested in the intersection of mathematics, statistics, finance and technology. I explore data, develop analytical solutions and build projects that transform quantitative knowledge into practical applications.
+
+</div>
+
+<div class="hero-actions">
+
+<a href="about.html" class="btn-primary-custom">More about me ↗</a>
+
+<a href="https://github.com/CREZSPO" target="_blank" class="btn-secondary-custom">Explore GitHub ↗</a>
+
+</div>
+
+</div>
+
+---
+
+## Areas of interest
+
+<div class="skills">
+<span class="skill">Python</span>
+<span class="skill">Statistics</span>
+<span class="skill">Data Science</span>
+<span class="skill">Actuarial Mathematics</span>
+<span class="skill">SQL</span>
+<span class="skill">Machine Learning</span>
+<span class="skill">Financial Analytics</span>
+<span class="skill">Data Visualization</span>
+</div>
+
+## Selected work
+
+<div class="section-description">
+
+A collection of projects exploring statistical methods, data analysis, programming and quantitative applications.
+
+</div>
+
+<div class="project-grid">
+
+<div class="project-card">
+
+<div class="project-tag">DATA SCIENCE</div>
+
+### Exploratory Data Analysis
+
+Discovering patterns, relationships and insights through data exploration, statistical analysis and visualization.
+
+**Python · Pandas · Matplotlib**
+
+</div>
+
+<div class="project-card">
+
+<div class="project-tag">STATISTICS</div>
+
+### Statistical Modeling
+
+Applying probability, regression and statistical inference to understand data and develop quantitative models.
+
+**Python · NumPy · SciPy**
+
+</div>
+
+<div class="project-card">
+
+<div class="project-tag">FINANCE</div>
+
+### Financial Analytics
+
+Exploring financial data, quantitative methods and analytical tools for financial decision-making.
+
+**Python · Statistics · Finance**
+
+</div>
+
+<div class="project-card">
+
+<div class="project-tag">PROGRAMMING</div>
+
+### Automation & Development
+
+Building practical applications and solutions by combining programming, databases and analytical thinking.
+
+**Python · SQL · IBM i**
+
+</div>
+
+</div>
+
+---
+
+## The objective
+
+I believe that strong analytical thinking comes from combining mathematical foundations with practical implementation.
+
+This portfolio documents my learning process, technical development and projects across data science, statistics and quantitative analytics.

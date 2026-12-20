@@ -1,21 +1,34 @@
+
 project:
   type: website
+  output-dir: _site
 
 website:
-  title: "CREZSPO Portfolio"
+  title: "CREZSPO"
+  description: "Actuarial Science, Data Science and Quantitative Analytics Portfolio."
+  site-url: "https://CREZSPO.github.io"
+
   navbar:
+    title: "CREZSPO."
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: about.qmd
+        text: About
+
+    right:
+      - icon: github
+        href: https://github.com/CREZSPO
+        aria-label: GitHub
+
+  page-footer:
+    left: "© 2026 CREZSPO"
+    right: "Built with Quarto"
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: cosmo
     css: styles.css
-    toc: true
-
-
-
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true

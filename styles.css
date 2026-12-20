@@ -1,1 +1,246 @@
 /* css styles */
+
+/* =========================================
+   CREZSPO — DESIGN SYSTEM
+   Modern Minimalist
+   ========================================= */
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #64748b;
+  --accent: #2563eb;
+  --border: #e2e8f0;
+
+  --font-main: "Inter", sans-serif;
+}
+
+/* General */
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-main);
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4 {
+  color: var(--text);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  color: #1d4ed8;
+}
+
+/* Navigation */
+
+.navbar {
+  background: var(--surface) !important;
+  border-bottom: 1px solid var(--border);
+  padding: 14px 0;
+}
+
+.navbar-brand {
+  color: var(--text) !important;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  font-size: 1.35rem;
+}
+
+.navbar .nav-link {
+  color: var(--muted) !important;
+  font-weight: 500;
+  font-size: 0.92rem;
+}
+
+.navbar .nav-link:hover {
+  color: var(--accent) !important;
+}
+
+/* Main content */
+
+#quarto-content {
+  padding-top: 30px;
+}
+
+main {
+  max-width: 1120px;
+}
+
+/* Hero */
+
+.hero {
+  padding: 100px 0 85px;
+  max-width: 850px;
+}
+
+.hero-label {
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: clamp(2.8rem, 6vw, 4.7rem);
+  line-height: 1.08;
+  max-width: 850px;
+  margin-bottom: 25px;
+}
+
+.hero-description {
+  color: var(--muted);
+  font-size: 1.15rem;
+  max-width: 680px;
+  line-height: 1.8;
+}
+
+/* Buttons */
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+
+.btn-primary-custom,
+.btn-secondary-custom {
+  display: inline-block;
+  padding: 11px 22px;
+  border-radius: 7px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-primary-custom {
+  background: var(--text);
+  color: white !important;
+}
+
+.btn-primary-custom:hover {
+  background: var(--accent);
+  color: white !important;
+  transform: translateY(-2px);
+}
+
+.btn-secondary-custom {
+  border: 1px solid var(--border);
+  color: var(--text) !important;
+  background: var(--surface);
+}
+
+.btn-secondary-custom:hover {
+  border-color: var(--accent);
+  color: var(--accent) !important;
+}
+
+/* Sections */
+
+.section-heading {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+
+.section-description {
+  color: var(--muted);
+  margin-bottom: 35px;
+}
+
+/* Project cards */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin: 30px 0 75px;
+}
+
+.project-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  border-color: #94a3b8;
+}
+
+.project-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+
+.project-card p {
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.project-tag {
+  display: inline-block;
+  color: var(--accent);
+  background: #eff6ff;
+  padding: 4px 10px;
+  border-radius: 5px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+/* Skills */
+
+.skills {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 25px 0 75px;
+}
+
+.skill {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 0.83rem;
+  font-weight: 500;
+}
+
+/* Footer */
+
+.nav-footer {
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 65px 0 55px;
+  }
+
+  .hero h1 {
+    font-size: 2.8rem;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}
