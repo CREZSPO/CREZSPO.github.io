@@ -1,4 +1,3 @@
-
 ---
 title: "Home"
 ---
@@ -6,14 +5,14 @@ title: "Home"
 <div class="hero">
 
 <div class="hero-label">
-ACTUARIAL SCIENCE · DATA SCIENCE · QUANTITATIVE ANALYTICS
+ACTUARIAL SCIENCE · DATA SCIENCE · SOFTWARE DEVELOPMENT
 </div>
 
-# Turning complex data into meaningful insights.
+# Turning mathematics and data into practical solutions.
 
 <div class="hero-description">
 
-I'm interested in the intersection of mathematics, statistics, finance and technology. I explore data, develop analytical solutions and build projects that transform quantitative knowledge into practical applications.
+I'm an actuary with a strong interest in statistics, data science and software development. I enjoy combining mathematical foundations with programming to analyze data, solve problems and build useful analytical tools.
 
 </div>
 
@@ -21,7 +20,7 @@ I'm interested in the intersection of mathematics, statistics, finance and techn
 
 <a href="about.html" class="btn-primary-custom">More about me ↗</a>
 
-<a href="https://github.com/CREZSPO" target="_blank" class="btn-secondary-custom">Explore GitHub ↗</a>
+<a href="https://github.com/CREZSPO" target="_blank" rel="noopener noreferrer" class="btn-secondary-custom">Explore GitHub ↗</a>
 
 </div>
 
@@ -29,24 +28,11 @@ I'm interested in the intersection of mathematics, statistics, finance and techn
 
 ---
 
-## Areas of interest
-
-<div class="skills">
-<span class="skill">Python</span>
-<span class="skill">Statistics</span>
-<span class="skill">Data Science</span>
-<span class="skill">Actuarial Mathematics</span>
-<span class="skill">SQL</span>
-<span class="skill">Machine Learning</span>
-<span class="skill">Financial Analytics</span>
-<span class="skill">Data Visualization</span>
-</div>
-
-## Selected work
+## Featured projects
 
 <div class="section-description">
 
-A collection of projects exploring statistical methods, data analysis, programming and quantitative applications.
+Selected projects in predictive modeling, statistical inference, machine learning and database development. Each project links to its source repository.
 
 </div>
 
@@ -54,49 +40,97 @@ A collection of projects exploring statistical methods, data analysis, programmi
 
 <div class="project-card">
 
-<div class="project-tag">DATA SCIENCE</div>
+<div class="project-tag">ACTUARIAL · MACHINE LEARNING</div>
 
-### Exploratory Data Analysis
+### Modeling Car Insurance Claim Outcomes
 
-Discovering patterns, relationships and insights through data exploration, statistical analysis and visualization.
+Exploring predictive modeling for insurance claims. The objective is to identify relevant customer characteristics and evaluate their usefulness in estimating claim likelihood.
 
-**Python · Pandas · Matplotlib**
+**Python · Pandas · Statistical Modeling · Classification**
+
+<div class="project-links">
+<a href="https://github.com/CREZSPO/Modeling-Car-Insurance-Claim-Outcomes" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+</div>
 
 </div>
 
 <div class="project-card">
 
-<div class="project-tag">STATISTICS</div>
+<div class="project-tag">MACHINE LEARNING</div>
 
-### Statistical Modeling
+### Predictive Modeling for Agriculture
 
-Applying probability, regression and statistical inference to understand data and develop quantitative models.
+Applying multiclass classification to soil measurements to predict suitable crops and investigate which soil variables provide the most predictive information.
 
-**Python · NumPy · SciPy**
+**Python · Pandas · Scikit-learn · Classification**
+
+<div class="project-links">
+<a href="https://github.com/CREZSPO/Predictive-Modeling-for-Agriculture" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+</div>
 
 </div>
 
 <div class="project-card">
 
-<div class="project-tag">FINANCE</div>
+<div class="project-tag">UNSUPERVISED LEARNING</div>
 
-### Financial Analytics
+### Clustering Antarctic Penguin Species
 
-Exploring financial data, quantitative methods and analytical tools for financial decision-making.
+Using biological measurements to explore natural groupings in penguin data through unsupervised learning.
 
-**Python · Statistics · Finance**
+**Python · Clustering · Data Exploration**
+
+<div class="project-links">
+<a href="https://github.com/CREZSPO/Clustering-Antartic-Penguin-Species" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+</div>
 
 </div>
 
 <div class="project-card">
 
-<div class="project-tag">PROGRAMMING</div>
+<div class="project-tag">STATISTICAL INFERENCE</div>
 
-### Automation & Development
+### Hypothesis Testing: Soccer Matches
 
-Building practical applications and solutions by combining programming, databases and analytical thinking.
+Investigating whether average goals scored differ between men's and women's international FIFA World Cup matches using statistical hypothesis testing.
 
-**Python · SQL · IBM i**
+**Python · SciPy · Hypothesis Testing**
+
+<div class="project-links">
+<a href="https://github.com/CREZSPO/Hypothesis-Testing-with-Men-and-Women-Soccer-Matches" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+</div>
+
+</div>
+
+<div class="project-card">
+
+<div class="project-tag">PREDICTIVE ANALYTICS</div>
+
+### Predicting Movie Rental Durations
+
+Comparing regression approaches to estimate DVD rental duration from customer, rental and movie characteristics.
+
+**Python · Pandas · Regression · Model Evaluation**
+
+<div class="project-links">
+<a href="https://github.com/CREZSPO/Predicting-Movie-Rental-Durations" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+</div>
+
+</div>
+
+<div class="project-card">
+
+<div class="project-tag">DATABASE DESIGN</div>
+
+### Hospital Database System
+
+A database design project covering requirements analysis, entity-relationship modeling, normalization, relational schema implementation and SQL operations.
+
+**PostgreSQL · PL/pgSQL · Data Modeling · SQL**
+
+<div class="project-links">
+<a href="https://github.com/CREZSPO/Base-de-Datos-Hospital" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+</div>
 
 </div>
 
@@ -104,8 +138,122 @@ Building practical applications and solutions by combining programming, database
 
 ---
 
-## The objective
+## Professional experience
 
-I believe that strong analytical thinking comes from combining mathematical foundations with practical implementation.
+<div class="experience-card">
 
-This portfolio documents my learning process, technical development and projects across data science, statistics and quantitative analytics.
+<div class="experience-heading">
+
+<div>
+<div class="project-tag">BANKING · ENTERPRISE TECHNOLOGY</div>
+
+### Banjercito
+
+**Systems Development · IBM i / AS/400**
+
+</div>
+
+<div class="experience-period">Current</div>
+
+</div>
+
+Working with enterprise banking systems, developing and maintaining applications on IBM i while exploring ways to modernize existing processes and improve data access.
+
+<div class="experience-item">
+
+**IBM i application development**
+
+Developing and maintaining business applications using RPG and SQLRPGLE, including debugging, business logic and operational processes.
+
+</div>
+
+<div class="experience-item">
+
+**Database development and analysis**
+
+Working with IBM Db2 for i, SQL queries, cursors, data processing and database operations.
+
+</div>
+
+<div class="experience-item">
+
+**REST API integration**
+
+Working with IBM Integrated Web Services and Open Liberty to expose IBM i programs through REST endpoints.
+
+</div>
+
+<div class="experience-item">
+
+**File-transfer modernization**
+
+Developing a web-based file-transfer solution to modernize legacy FTP workflows, using Java, HTTP multipart requests and the IBM i Integrated File System.
+
+</div>
+
+<div class="experience-item">
+
+**Statistical programming**
+
+Building reusable RPG service-program functionality for statistical calculations, including descriptive statistics.
+
+</div>
+
+<div class="experience-note">
+
+Selected technical work. Implementation details are intentionally generalized to respect internal systems and information.
+
+</div>
+
+</div>
+
+---
+
+## Technical skills
+
+<div class="skills-heading">Data science & analytics</div>
+
+<div class="skills">
+<span class="skill">Python</span>
+<span class="skill">Pandas</span>
+<span class="skill">NumPy</span>
+<span class="skill">SciPy</span>
+<span class="skill">Scikit-learn</span>
+<span class="skill">Statistics</span>
+<span class="skill">Machine Learning</span>
+<span class="skill">Data Visualization</span>
+<span class="skill">R</span>
+</div>
+
+<div class="skills-heading">Programming & databases</div>
+
+<div class="skills">
+<span class="skill">SQL</span>
+<span class="skill">IBM Db2</span>
+<span class="skill">PostgreSQL</span>
+<span class="skill">RPG</span>
+<span class="skill">SQLRPGLE</span>
+<span class="skill">Java</span>
+<span class="skill">Git</span>
+</div>
+
+<div class="skills-heading">Enterprise systems</div>
+
+<div class="skills">
+<span class="skill">IBM i / AS/400</span>
+<span class="skill">IBM IWS</span>
+<span class="skill">Open Liberty</span>
+<span class="skill">REST APIs</span>
+<span class="skill">IFS</span>
+</div>
+
+---
+
+## Analytical thinking meets practical implementation
+
+My interests lie at the intersection of actuarial science, statistics, finance and technology. I aim to keep strengthening my quantitative foundations while developing the programming and engineering skills needed to turn analytical ideas into practical solutions.
+
+<div class="closing-actions">
+<a href="https://github.com/CREZSPO" target="_blank" rel="noopener noreferrer" class="btn-primary-custom">Explore my GitHub ↗</a>
+<a href="about.html" class="btn-secondary-custom">About me ↗</a>
+</div>

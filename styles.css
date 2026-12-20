@@ -244,3 +244,120 @@ main {
     grid-template-columns: 1fr;
   }
 }
+
+/* =========================================
+   PROJECT AND EXPERIENCE SECTIONS
+   ========================================= */
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card h3 {
+  line-height: 1.35;
+}
+
+.project-links {
+  margin-top: auto;
+  padding-top: 18px;
+  font-size: 0.88rem;
+  font-weight: 650;
+}
+
+.project-links a {
+  color: var(--accent);
+}
+
+.project-links a:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* Professional experience */
+
+.experience-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 34px;
+  margin: 28px 0 75px;
+}
+
+.experience-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.experience-heading h3 {
+  margin-top: 8px;
+  margin-bottom: 5px;
+  font-size: 1.55rem;
+}
+
+.experience-period {
+  color: var(--muted);
+  font-size: 0.85rem;
+  white-space: nowrap;
+  padding-top: 5px;
+}
+
+.experience-item {
+  border-top: 1px solid var(--border);
+  padding: 19px 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.7;
+}
+
+.experience-item strong {
+  display: block;
+  color: var(--text);
+  margin-bottom: 5px;
+}
+
+.experience-note {
+  border-top: 1px solid var(--border);
+  padding-top: 17px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
+/* Skills */
+
+.skills-heading {
+  color: var(--text);
+  font-weight: 650;
+  font-size: 0.95rem;
+  margin-top: 25px;
+}
+
+/* Closing section */
+
+.closing-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 25px 0 65px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+  .experience-card {
+    padding: 23px;
+  }
+
+  .experience-heading {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .experience-period {
+    padding-top: 0;
+  }
+}
