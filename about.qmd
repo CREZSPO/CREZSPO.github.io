@@ -1,5 +1,100 @@
+
 ---
 title: "About"
 ---
 
-About this site
+::: {.about-profile-grid}
+
+::: {.about-hero}
+
+<div class="hero-label">
+ABOUT ME
+</div>
+
+# An actuarial perspective on data, mathematics and technology.
+
+I'm an actuary interested in using mathematical reasoning, statistical methods and programming to understand complex problems and develop practical solutions.
+
+My professional interests lie at the intersection of **actuarial science, data science, financial analytics and software development**.
+
+:::
+
+::: {.about-photo}
+
+![Professional portrait](images/profile.webp)
+
+:::
+
+:::
+
+---
+
+## Background
+
+My actuarial background has shaped the way I approach problems: starting with a mathematical foundation, understanding uncertainty, analyzing information and translating results into meaningful conclusions.
+
+I'm particularly interested in probability, statistics, predictive modeling and the application of quantitative methods to real-world financial and business problems.
+
+I believe that strong analytical skills become even more valuable when combined with the ability to implement solutions through programming and technology.
+
+## Professional experience
+
+### Banjercito
+
+**Systems Development · IBM i / AS/400**
+
+My current professional experience involves working with enterprise banking systems and IBM i technologies.
+
+This role has allowed me to develop practical experience in:
+
+- RPG and SQLRPGLE application development.
+- IBM Db2 for i and SQL-based data processing.
+- REST API integration using IBM Integrated Web Services and Open Liberty.
+- Java-based backend development and file-transfer modernization.
+- Reusable statistical functionality within RPG service programs.
+
+Working with enterprise systems has also strengthened my understanding of how business processes, databases and software architecture interact in production environments.
+
+## Data science and quantitative interests
+
+I'm continuously developing my knowledge in areas that connect actuarial mathematics with modern analytical techniques.
+
+**Statistical analysis**
+
+Probability, statistical inference, hypothesis testing, regression and exploratory data analysis.
+
+**Predictive modeling**
+
+Supervised learning, classification, regression, model evaluation and feature analysis.
+
+**Data engineering and programming**
+
+Python, SQL, relational databases, data processing and application development.
+
+**Financial and actuarial analytics**
+
+Risk analysis, quantitative modeling, financial data and the mathematical foundations behind decision-making.
+
+## Technical approach
+
+I enjoy understanding not only how a model or program works, but also the mathematical and computational principles behind it.
+
+My approach is based on three complementary areas:
+
+1. **Mathematical foundations** — understanding the theory behind analytical methods.
+2. **Computational implementation** — translating concepts into code, models and applications.
+3. **Practical application** — evaluating how a solution can address a real problem.
+
+## Current direction
+
+My goal is to continue growing toward data science and advanced quantitative analytics, strengthening my foundations in statistics, mathematics and machine learning while building on my experience with programming and enterprise databases.
+
+I'm especially interested in projects where statistical reasoning, financial knowledge and technology can come together to create measurable value.
+
+---
+
+## Let's connect
+
+I'm interested in connecting with people working in actuarial science, data science, quantitative finance, statistics and software development.
+
+[GitHub](https://github.com/CREZSPO)
