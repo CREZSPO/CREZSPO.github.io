@@ -439,10 +439,6 @@ main li {
   width: 100%;
   max-width: 350px;
   justify-self: end;
-  aspect-ratio: 4 / 5;
-  overflow: hidden;
-  border-radius: 12px;
-  border: 1px solid var(--border);
 }
 
 /* Handle Quarto's image wrappers */
@@ -455,12 +451,12 @@ main li {
 }
 
 .about-photo img {
+  display: block;
   width: 100%;
-  height: 100%;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: center 35%;
-  display: block;
-  border-radius: inherit;
+  border-radius: 12px;
 }
 
 /* About page headings */
@@ -472,12 +468,6 @@ main li {
 /* Mobile layout */
 
 @media (max-width: 768px) {
-  .about-profile-grid {
-    grid-template-columns: 1fr;
-    gap: 25px;
-    padding-top: 30px;
-  }
-
   .about-photo {
     max-width: 300px;
     justify-self: start;

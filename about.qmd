@@ -21,7 +21,7 @@ My professional interests lie at the intersection of **actuarial science, data s
 
 ::: {.about-photo}
 
-![Professional portrait](images/profile.webp)
+<img src="images/profile.webp" alt="Portrait of CREZSPO">
 
 :::
 
